@@ -1,0 +1,54 @@
+baseURL = "https://blog.phoebusdaylight.com/"
+languageCode = "en"
+title = "Phoebus Daylight Blog"
+enableRobotsTXT = true
+enableGitInfo = false
+summaryLength = 40
+
+[pagination]
+  pagerSize = 9
+
+[taxonomies]
+  category = "categories"
+  tag = "tags"
+
+# Post URLs look like blog.phoebusdaylight.com/sda-ase-lux-explained/
+[permalinks]
+  [permalinks.page]
+    posts = "/:slug/"
+
+[markup]
+  [markup.goldmark.renderer]
+    unsafe = false
+  [markup.tableOfContents]
+    startLevel = 2
+    endLevel = 2
+  [markup.highlight]
+    noClasses = true
+    style = "monokai"
+
+[imaging]
+  quality = 82
+  resampleFilter = "Lanczos"
+
+[sitemap]
+  changeFreq = "weekly"
+  priority = 0.5
+
+[outputs]
+  home = ["HTML", "RSS"]
+  section = ["HTML", "RSS"]
+
+[params]
+  description = "Plain-language guides to daylight analysis for architects: sDA, ASE and lux, early-design decisions, glare and computational workflows."
+  # Links back to the main site. Check these match the real pages.
+  mainSite = "https://phoebusdaylight.com/"
+  tryURL = "https://phoebusdaylight.com/"
+  pricingURL = "https://phoebusdaylight.com/pricing"
+  termsURL = "https://phoebusdaylight.com/terms"
+  privacyURL = "https://phoebusdaylight.com/privacy"
+  contactEmail = ""
+  # Shown under every "free run" call to action (from the brand rules).
+  freeRunNote = "*One analysis at a single date and time, up to 6 floors and about 3,000 points. Year-round scores are not included. Results are kept for 5 days."
+  limitsNote = "Phoebus results are early-design estimates, not official certificates. Blinds and shades are not included yet."
+  defaultImage = "og-default.png"

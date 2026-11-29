@@ -1,0 +1,17 @@
+<header class="site-header band-charcoal">
+  <div class="wrap header-row">
+    <a class="brand" href="{{ site.Params.mainSite }}" aria-label="Phoebus Daylight home">
+      <svg class="brand-mark" width="28" height="28" viewBox="0 0 28 28" aria-hidden="true">
+        <path d="M2 26 A 8 8 0 0 1 10 18" fill="none" stroke="currentColor" stroke-width="1.6"/>
+        <path d="M2 26 A 15 15 0 0 1 17 11" fill="none" stroke="currentColor" stroke-width="1.6"/>
+        <path d="M2 26 A 22 22 0 0 1 24 4" fill="none" stroke="currentColor" stroke-width="1.6"/>
+      </svg>
+      <span class="brand-name">Phoebus Daylight</span>
+    </a>
+    <nav class="nav" aria-label="Main">
+      <a href="{{ "/" | relURL }}" {{ if or .IsHome .IsPage }}aria-current="page"{{ end }}>Blog</a>
+      <a href="{{ site.Params.pricingURL }}">Pricing</a>
+      <a class="btn btn-secondary btn-sm" href="{{ site.Params.tryURL }}">Sign in / Try it</a>
+    </nav>
+  </div>
+</header>

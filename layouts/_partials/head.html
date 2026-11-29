@@ -1,0 +1,74 @@
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+{{- $title := cond .IsHome (printf "%s · Daylight analysis explained for architects" site.Title) (printf "%s · %s" .Title site.Title) -}}
+{{- with .Params.seo_title }}{{ $title = . }}{{ end -}}
+{{- $desc := .Description | default .Summary | default site.Params.description | plainify | truncate 160 -}}
+<title>{{ $title }}</title>
+<meta name="description" content="{{ $desc }}">
+<link rel="canonical" href="{{ .Permalink }}">
+{{- if or .Draft (eq hugo.Environment "development") }}
+<meta name="robots" content="noindex">
+{{- end }}
+<meta name="theme-color" content="#656970">
+<link rel="icon" href="{{ "favicon.svg" | relURL }}" type="image/svg+xml">
+<link rel="alternate" type="application/rss+xml" title="{{ site.Title }}" href="{{ "index.xml" | absURL }}">
+
+{{/* Fonts: Fraunces for headings, Inter for text (design system) */}}
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;0,9..144,500;1,9..144,300&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+
+{{- $css := resources.Get "css/main.css" | minify | fingerprint }}
+<link rel="stylesheet" href="{{ $css.RelPermalink }}" integrity="{{ $css.Data.Integrity }}">
+
+{{/* Social sharing image: the post's cover if it exists, else the default */}}
+{{- $og := "" -}}
+{{- with .Params.cover -}}
+  {{- with $.Resources.GetMatch . -}}
+    {{- if in (slice "image/jpeg" "image/png" "image/webp") .MediaType.Type -}}
+      {{- $og = (.Fill "1200x630 Center jpg q85").Permalink -}}
+    {{- end -}}
+  {{- end -}}
+{{- end -}}
+{{- if not $og }}{{ $og = site.Params.defaultImage | absURL }}{{ end -}}
+
+<meta property="og:site_name" content="{{ site.Title }}">
+<meta property="og:type" content="{{ if .IsPage }}article{{ else }}website{{ end }}">
+<meta property="og:title" content="{{ .Title | default site.Title }}">
+<meta property="og:description" content="{{ $desc }}">
+<meta property="og:url" content="{{ .Permalink }}">
+<meta property="og:image" content="{{ $og }}">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+{{- with .Params.cover_alt }}
+<meta property="og:image:alt" content="{{ . }}">
+{{- end }}
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="{{ .Title | default site.Title }}">
+<meta name="twitter:description" content="{{ $desc }}">
+<meta name="twitter:image" content="{{ $og }}">
+
+{{- if .IsPage }}
+<meta property="article:published_time" content="{{ .Date.Format "2006-01-02T15:04:05Z07:00" }}">
+<meta property="article:modified_time" content="{{ .Lastmod.Format "2006-01-02T15:04:05Z07:00" }}">
+{{- range .Params.tags }}
+<meta property="article:tag" content="{{ . }}">
+{{- end }}
+{{- $ld := dict
+  "@context" "https://schema.org"
+  "@type" "BlogPosting"
+  "headline" .Title
+  "description" $desc
+  "image" (slice $og)
+  "datePublished" (.Date.Format "2006-01-02T15:04:05Z07:00")
+  "dateModified" (.Lastmod.Format "2006-01-02T15:04:05Z07:00")
+  "mainEntityOfPage" .Permalink
+  "keywords" (delimit (.Params.keywords | default (slice)) ", ")
+  "author" (dict "@type" "Organization" "name" "Phoebus Daylight" "url" site.Params.mainSite)
+  "publisher" (dict "@type" "Organization" "name" "Phoebus Daylight" "url" site.Params.mainSite "logo" (dict "@type" "ImageObject" "url" ("favicon.svg" | absURL)))
+-}}
+<script type="application/ld+json">{{ $ld | jsonify | safeJS }}</script>
+{{- else if .IsHome }}
+{{- $ld := dict "@context" "https://schema.org" "@type" "Blog" "name" site.Title "url" site.BaseURL "description" site.Params.description "publisher" (dict "@type" "Organization" "name" "Phoebus Daylight" "url" site.Params.mainSite) -}}
+<script type="application/ld+json">{{ $ld | jsonify | safeJS }}</script>
+{{- end }}

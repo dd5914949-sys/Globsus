@@ -1,0 +1,72 @@
+{{ define "main" }}
+<article class="post">
+  <header class="post-head band-charcoal">
+    <div class="wrap wrap-narrow">
+      <p class="eyebrow">
+        <a href="{{ "/" | relURL }}">Blog</a>
+        {{ with .Params.categories }} · {{ with site.GetPage (printf "/categories/%s" (index . 0 | urlize)) }}<a href="{{ .RelPermalink }}">{{ .Title }}</a>{{ else }}{{ index . 0 }}{{ end }}{{ end }}
+      </p>
+      <h1 class="post-title">{{ .Title }}</h1>
+      {{ with .Description }}<p class="lead on-dark-body post-lead">{{ . }}</p>{{ end }}
+      <p class="caption on-dark-muted post-meta">
+        {{ if .Draft }}<span class="badge badge-dark">Draft, not live</span>{{ end }}
+        {{ if .Params.outline }}<span class="badge badge-dark">Outline only</span>{{ end }}
+        <time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "2 January 2006" }}</time>
+        · {{ .ReadingTime }} min read
+        · By {{ .Params.author | default "Phoebus Daylight" }}
+      </p>
+    </div>
+    {{ partial "cover.html" . }}
+  </header>
+
+  <div class="band-paper post-band">
+    <div class="wrap wrap-narrow">
+      {{ with .Params.takeaways }}
+      <aside class="takeaways" aria-label="Key takeaways">
+        <p class="eyebrow eyebrow-paper">In short</p>
+        <ul>{{ range . }}<li>{{ . | markdownify }}</li>{{ end }}</ul>
+      </aside>
+      {{ end }}
+
+      {{ if and (gt (len .TableOfContents) 80) (ne .Params.toc false) }}
+      <details class="toc">
+        <summary>On this page</summary>
+        {{ .TableOfContents }}
+      </details>
+      {{ end }}
+
+      <div class="prose">
+        {{ .Content }}
+      </div>
+
+      {{ with .Params.sources }}
+      <section class="sources" aria-labelledby="sources-title">
+        <h2 id="sources-title">Sources and further reading</h2>
+        <ol>
+          {{ range . }}<li><a href="{{ .url }}" rel="noopener">{{ .title }}</a>{{ with .note }} · <span class="ink-muted">{{ . }}</span>{{ end }}</li>{{ end }}
+        </ol>
+      </section>
+      {{ end }}
+
+      {{ with .Params.tags }}
+      <p class="post-tags">
+        {{ range . }}{{ with site.GetPage (printf "/tags/%s" (. | urlize)) }}<a class="chip chip-paper" href="{{ .RelPermalink }}">{{ .Title }}</a>{{ end }}{{ end }}
+      </p>
+      {{ end }}
+    </div>
+  </div>
+
+  {{ $related := .Site.RegularPages.Related . | first 3 }}
+  {{ with $related }}
+  <section class="band-paper related" aria-labelledby="related-title">
+    <div class="wrap">
+      <p class="eyebrow eyebrow-paper" id="related-title">Keep reading</p>
+      <div class="grid">
+        {{ range . }}{{ partial "card.html" (dict "page" . "big" false) }}{{ end }}
+      </div>
+    </div>
+  </section>
+  {{ end }}
+</article>
+{{ partial "cta.html" . }}
+{{ end }}

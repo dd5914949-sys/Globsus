@@ -1,0 +1,5 @@
+{{/* Usage: {{< note title="Limits" >}}Text in **markdown**{{< /note >}} */}}
+<aside class="note">
+  {{ with .Get "title" }}<p class="eyebrow eyebrow-paper">{{ . }}</p>{{ end }}
+  <div>{{ .Inner | .Page.RenderString (dict "display" "block") }}</div>
+</aside>

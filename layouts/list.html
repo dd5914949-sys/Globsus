@@ -1,0 +1,25 @@
+{{ define "main" }}
+<section class="hero hero-small band-charcoal">
+  <div class="wrap">
+    <p class="eyebrow">{{ if eq .Kind "term" }}{{ .Data.Plural | humanize }}{{ else }}Blog{{ end }}</p>
+    <h1 class="hero-title hero-title-sm">{{ .Title }}</h1>
+    {{ with .Description }}<p class="lead on-dark-body hero-lead">{{ . }}</p>{{ end }}
+  </div>
+</section>
+<section class="band-paper">
+  <div class="wrap">
+    {{ if eq .Kind "taxonomy" }}
+      <div class="chips chips-paper">
+        {{ range .Data.Terms.ByCount }}<a class="chip chip-paper" href="{{ .Page.RelPermalink }}">{{ .Page.Title }} <span>({{ .Count }})</span></a>{{ end }}
+      </div>
+    {{ else }}
+      {{ $pager := .Paginate .RegularPages }}
+      <div class="grid">
+        {{ range $pager.Pages }}{{ partial "card.html" (dict "page" . "big" false) }}{{ end }}
+      </div>
+      {{ partial "pager.html" $pager }}
+    {{ end }}
+  </div>
+</section>
+{{ partial "cta.html" . }}
+{{ end }}

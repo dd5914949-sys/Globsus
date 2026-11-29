@@ -1,0 +1,19 @@
+<footer class="site-footer band-deep">
+  <div class="wrap footer-grid">
+    <div>
+      <p class="footer-brand">Phoebus Daylight</p>
+      <p class="caption on-dark-muted">See how much daylight your building gets, before you build it.</p>
+    </div>
+    <nav class="footer-links" aria-label="Footer">
+      <a href="{{ site.Params.mainSite }}">Home</a>
+      <a href="{{ site.Params.pricingURL }}">Pricing</a>
+      <a href="{{ site.Params.termsURL }}">Terms</a>
+      <a href="{{ site.Params.privacyURL }}">Privacy</a>
+      <a href="{{ "index.xml" | relURL }}">RSS</a>
+    </nav>
+  </div>
+  <div class="wrap">
+    <p class="caption on-dark-muted footer-small">{{ site.Params.limitsNote }}</p>
+    <p class="caption on-dark-muted footer-small">© {{ now.Year }} Phoebus Daylight{{ with site.Params.contactEmail }} · <a href="mailto:{{ . }}">{{ . }}</a>{{ end }}</p>
+  </div>
+</footer>

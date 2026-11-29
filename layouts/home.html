@@ -1,0 +1,41 @@
+{{ define "main" }}
+<section class="hero band-charcoal">
+  <div class="wrap">
+    <p class="eyebrow">The Phoebus Daylight blog</p>
+    <h1 class="hero-title">Daylight, <em>explained</em> for people who design buildings.</h1>
+    <p class="lead on-dark-body hero-lead">Plain-language guides to daylight metrics, early-design decisions and computational workflows. Written for busy architects, not lighting specialists.</p>
+    {{ with site.Taxonomies.categories }}
+    <nav class="chips" aria-label="Topics">
+      {{ range .ByCount }}<a class="chip" href="{{ .Page.RelPermalink }}">{{ .Page.Title }}</a>{{ end }}
+    </nav>
+    {{ end }}
+  </div>
+</section>
+
+<section class="band-paper">
+  <div class="wrap">
+    {{ $posts := where site.RegularPages "Section" "posts" }}
+    {{ if not $posts }}
+      <p class="lead">No posts are published yet. Run <strong>publish.bat</strong> to choose which drafts go live.</p>
+    {{ else }}
+      {{ $pager := .Paginate $posts }}
+      {{ if eq $pager.PageNumber 1 }}
+        {{ with index $pager.Pages 0 }}
+          <p class="eyebrow eyebrow-paper section-eyebrow">Latest</p>
+          {{ partial "card.html" (dict "page" . "big" true) }}
+        {{ end }}
+        <p class="eyebrow eyebrow-paper section-eyebrow">More articles</p>
+        <div class="grid">
+          {{ range after 1 $pager.Pages }}{{ partial "card.html" (dict "page" . "big" false) }}{{ end }}
+        </div>
+      {{ else }}
+        <div class="grid">
+          {{ range $pager.Pages }}{{ partial "card.html" (dict "page" . "big" false) }}{{ end }}
+        </div>
+      {{ end }}
+      {{ partial "pager.html" $pager }}
+    {{ end }}
+  </div>
+</section>
+{{ partial "cta.html" . }}
+{{ end }}

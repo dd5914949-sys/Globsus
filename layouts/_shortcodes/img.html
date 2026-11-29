@@ -1,0 +1,27 @@
+{{/*
+  Usage: {{< img src="lightmap-a.jpg" alt="..." caption="..." brief="What to make" >}}
+  Put the image file in the same folder as the post's index.md.
+  Missing image: hidden on the live site, shown as a dashed brief box in local preview.
+*/}}
+{{- $src := .Get "src" -}}
+{{- $alt := .Get "alt" | default "" -}}
+{{- $cap := .Get "caption" -}}
+{{- $brief := .Get "brief" -}}
+{{- $wide := eq (.Get "wide") "true" -}}
+{{- $r := .Page.Resources.GetMatch $src -}}
+{{- if $r -}}
+  {{- $img := $r -}}{{- $w := 0 -}}{{- $h := 0 -}}
+  {{- if in (slice "image/jpeg" "image/png" "image/webp") $r.MediaType.Type -}}
+    {{- if gt $r.Width 1600 }}{{ $img = $r.Resize "1600x webp q82" }}{{ else }}{{ $img = $r.Process "webp q82" }}{{ end -}}
+    {{- $w = $img.Width -}}{{- $h = $img.Height -}}
+  {{- end }}
+<figure class="fig{{ if $wide }} fig-wide{{ end }}">
+  <img src="{{ $img.RelPermalink }}"{{ with $w }} width="{{ . }}"{{ end }}{{ with $h }} height="{{ . }}"{{ end }} alt="{{ $alt }}" loading="lazy" decoding="async">
+  {{ with $cap }}<figcaption>{{ . | markdownify }}</figcaption>{{ end }}
+</figure>
+{{- else if hugo.IsServer }}
+<figure class="fig">
+  <div class="ph"><strong>Image to make: {{ $src }}</strong><span>{{ $brief }}</span></div>
+  {{ with $cap }}<figcaption>{{ . | markdownify }}</figcaption>{{ end }}
+</figure>
+{{- end -}}

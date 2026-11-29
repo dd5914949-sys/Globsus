@@ -1,0 +1,17 @@
+{{/* Post cover. Shows the image if the file is in the post folder. In local preview (hugo server) a missing image shows a dashed box with the image brief; on the live site nothing is shown. */}}
+{{- with .Params.cover -}}
+  {{- $r := $.Resources.GetMatch . -}}
+  {{- if $r -}}
+    {{- $img := $r -}}{{- $w := 0 -}}{{- $h := 0 -}}
+    {{- if in (slice "image/jpeg" "image/png" "image/webp") $r.MediaType.Type -}}
+      {{- if gt $r.Width 1600 }}{{ $img = $r.Resize "1600x webp q82" }}{{ else }}{{ $img = $r.Process "webp q82" }}{{ end -}}
+    {{- $w = $img.Width -}}{{- $h = $img.Height -}}
+    {{- end }}
+    <figure class="wrap cover">
+      <img src="{{ $img.RelPermalink }}"{{ with $w }} width="{{ . }}"{{ end }}{{ with $h }} height="{{ . }}"{{ end }} alt="{{ $.Params.cover_alt }}" fetchpriority="high">
+      {{ with $.Params.cover_caption }}<figcaption class="caption on-dark-muted">{{ . | markdownify }}</figcaption>{{ end }}
+    </figure>
+  {{- else if hugo.IsServer }}
+    <div class="wrap cover"><div class="ph ph-dark"><strong>Cover image to make: {{ . }}</strong><span>{{ $.Params.cover_brief }}</span></div></div>
+  {{- end -}}
+{{- end -}}

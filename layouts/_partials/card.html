@@ -1,0 +1,23 @@
+{{/* A post card on paper. Context: dict "page" $page "big" bool */}}
+{{- $p := .page -}}
+<article class="card{{ if .big }} card-big{{ end }}">
+  <a class="card-media" href="{{ $p.RelPermalink }}" tabindex="-1" aria-hidden="true">
+    {{- $img := "" -}}
+    {{- with $p.Params.cover }}{{ with $p.Resources.GetMatch . }}{{ if in (slice "image/jpeg" "image/png" "image/webp") .MediaType.Type }}{{ $img = .Fill "960x540 Center webp q80" }}{{ end }}{{ end }}{{ end -}}
+    {{- if $img }}
+      <img src="{{ $img.RelPermalink }}" width="{{ $img.Width }}" height="{{ $img.Height }}" alt="" loading="lazy" decoding="async">
+    {{- else }}
+      {{ partial "motif.html" . }}
+    {{- end }}
+  </a>
+  <div class="card-body">
+    {{ with $p.Params.categories }}<p class="eyebrow eyebrow-paper">{{ index . 0 }}</p>{{ end }}
+    <h2 class="card-title"><a href="{{ $p.RelPermalink }}">{{ $p.Title }}</a></h2>
+    <p class="card-desc">{{ $p.Description | default $p.Summary | plainify | truncate 170 }}</p>
+    <p class="caption card-meta">
+      {{ if $p.Draft }}<span class="badge">Draft</span>{{ end }}
+      {{ if $p.Params.outline }}<span class="badge">Outline</span>{{ end }}
+      <time datetime="{{ $p.Date.Format "2006-01-02" }}">{{ $p.Date.Format "2 January 2006" }}</time> · {{ $p.ReadingTime }} min read
+    </p>
+  </div>
+</article>
