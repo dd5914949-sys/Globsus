@@ -3,8 +3,8 @@ title: "sDA, ASE and lux explained without the jargon"
 slug: "sda-ase-lux-explained"
 seo_title: "sDA, ASE and Lux Explained: A Plain Guide to Daylight Metrics"
 description: "What lux, spatial daylight autonomy (sDA) and annual sunlight exposure (ASE) mean, how they are calculated, and how to read them on a real project."
-date: 2026-11-28T09:00:00-05:00
-draft: true
+date: 2026-11-28T20:47:30-05:00
+draft: false
 rank: 3
 author: "Phoebus Daylight"
 categories: ["Daylight basics"]

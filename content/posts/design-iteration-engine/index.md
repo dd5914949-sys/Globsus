@@ -3,8 +3,8 @@ title: "From measuring to improving: a design iteration engine for daylight"
 slug: "design-iteration-engine"
 seo_title: "Design Iteration for Daylight: Compare Options, Not Just Check Them"
 description: "Most daylight studies check one finished design. A design iteration engine compares several options early and shows which change improves the light."
-date: 2026-11-28T09:00:00-05:00
-draft: true
+date: 2026-11-28T20:47:23-05:00
+draft: false
 rank: 1
 author: "Phoebus Daylight"
 categories: ["Design workflow"]

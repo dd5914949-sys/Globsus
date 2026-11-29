@@ -3,8 +3,8 @@ title: "Why daylight analysis belongs at the start of design, not the end"
 slug: "daylight-analysis-early-design-stage"
 seo_title: "Daylight Analysis in Early Design: Why Timing Matters Most"
 description: "The decisions that shape daylight are made in the first weeks of design. Here is what gets locked in early and a simple way to test it."
-date: 2026-11-28T09:00:00-05:00
-draft: true
+date: 2026-11-28T20:47:29-05:00
+draft: false
 rank: 2
 author: "Phoebus Daylight"
 categories: ["Design workflow"]
