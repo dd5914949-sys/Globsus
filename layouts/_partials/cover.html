@@ -1,6 +1,6 @@
 {{/* Post cover. Shows the image if the file is in the post folder. In local preview (hugo server) a missing image shows a dashed box with the image brief; on the live site nothing is shown. */}}
 {{- with .Params.cover -}}
-  {{- $r := $.Resources.GetMatch . -}}
+  {{- $r := or ($.Resources.GetMatch .) ($.Resources.GetMatch "cover.*") -}}
   {{- if $r -}}
     {{- $img := $r -}}{{- $w := 0 -}}{{- $h := 0 -}}
     {{- if in (slice "image/jpeg" "image/png" "image/webp") $r.MediaType.Type -}}

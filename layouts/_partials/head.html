@@ -24,7 +24,7 @@
 {{/* Social sharing image: the post's cover if it exists, else the default */}}
 {{- $og := "" -}}
 {{- with .Params.cover -}}
-  {{- with $.Resources.GetMatch . -}}
+  {{- with (or ($.Resources.GetMatch .) ($.Resources.GetMatch "cover.*")) -}}
     {{- if in (slice "image/jpeg" "image/png" "image/webp") .MediaType.Type -}}
       {{- $og = (.Fill "1200x630 Center jpg q85").Permalink -}}
     {{- end -}}

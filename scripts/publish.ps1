@@ -48,7 +48,7 @@ function Read-Posts {
     $cover = Get-Field $fm "cover"; if ($cover) { $imgs += $cover }
     foreach ($m in [regex]::Matches($text, '\{\{<\s*img\s+src="([^"]+)"')) { $imgs += $m.Groups[1].Value }
     $missing = @()
-    foreach ($img in $imgs) { if (-not (Test-Path (Join-Path $dir.FullName $img))) { $missing += $img } }
+    foreach ($img in $imgs) { if (-not (Test-Path (Join-Path $dir.FullName $img))) { if ($img -like "cover.*" -and (Get-ChildItem -Path $dir.FullName -Filter "cover.*" -File | Where-Object { $_.Extension -match "^\.(jpg|jpeg|png|webp)$" })) { continue }; $missing += $img } }
 
     # links to other posts, e.g. (/sda-ase-lux-explained/)
     $links = @()

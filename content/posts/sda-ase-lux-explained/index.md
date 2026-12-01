@@ -10,7 +10,7 @@ author: "Phoebus Daylight"
 categories: ["Daylight basics"]
 tags: ["sDA", "ASE", "lux", "LEED", "LM-83", "EN 17037", "daylight metrics"]
 keywords: ["sDA ASE explained", "spatial daylight autonomy", "annual sunlight exposure", "what is lux", "sDA 300/50", "ASE 1000 250", "LEED daylight credit"]
-cover: "cover.jpg"
+cover: "cover.png"
 cover_alt: "Floor plan of an office level coloured from dark brown to warm cream. The open areas along the windows are cream, meaning they get 300 lux or more for most of the year; small rooms in the middle are dark brown."
 cover_caption: "Real Phoebus result · office test model · Level 1 · whole year (sDA): the share of working hours each spot gets 300 lux or more from daylight."
 cover_brief: "1600×900. One clean plan-view light map on charcoal #51565F with the full Phoebus lux legend (30, 100, 300, 1,000, 2,500, 5,000+). Walls warm white, windows gold. Caption: building, floor, date, time, sky."
