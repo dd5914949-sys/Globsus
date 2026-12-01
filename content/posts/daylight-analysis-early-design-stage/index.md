@@ -11,8 +11,8 @@ categories: ["Design workflow"]
 tags: ["early design", "massing", "orientation", "window-to-wall ratio", "concept design"]
 keywords: ["daylight analysis early design stage", "early stage daylight modeling", "concept design daylight", "massing daylight study", "when to do daylight analysis"]
 cover: "cover.jpg"
-cover_alt: "Three simple building massing models seen from above, each with a daylight map on its floor plates."
-cover_caption: "Three massing options tested before a single window was drawn. [Replace with your real Phoebus results.]"
+cover_alt: "Three floor plans of the same size side by side, coloured by daylight: a long deep block with a dark middle, a square with a central courtyard that is bright all round, and an L-shape with a dark inner corner."
+cover_caption: "Real Phoebus results · three massing options of about the same floor area (1,150–1,200 m²) · Level 1 · 21 March, 12:00, sunny sky · same scale, north up."
 cover_brief: "1600×900. Three massing studies (e.g. deep block, courtyard, L-shape) as plan-view light maps of the same floor area, same lux scale, on charcoal #51565F. Labels in Inter, key sDA or average lux under each in gold #F2C879."
 takeaways:
   - "Orientation, plan depth, floor-to-ceiling height and window area decide most of a building's daylight, and they are fixed early."
@@ -51,7 +51,7 @@ Daylight inside a building depends on a short list of choices. Almost all of the
 
 By the time a team is choosing window frames, every item on that list is settled. That is why late studies feel disappointing. They are asked to fix problems that were baked into the massing.
 
-{{< img src="decision-timeline.png" alt="A timeline from concept to construction. Early stages are labelled with the daylight decisions made there: orientation, depth, height, glazing. Late stages show only small fixes: blinds, finishes." caption="Most daylight decisions are made before schematic design ends. What's left later is fine-tuning." brief="Horizontal timeline graphic, 1600×700, paper #F6F2EA. Stages: Concept, Schematic, Design development, Construction docs, Construction. Above each, the daylight decisions still open (big gold-on-paper #8C5A14 words early, small grey words late). No stock icons." >}}
+{{< img src="decision-timeline.png" alt="A timeline of five design stages. Concept has the biggest daylight decisions: orientation, plan depth, courtyards and atria, storey height and how much glass. Later stages list smaller choices, ending with small fixes only during construction. A shaded wedge shrinks along the timeline, showing the room left to change the daylight." caption="Most daylight decisions are made before schematic design ends. What is left later is fine-tuning." >}}
 
 ## Why early changes are worth more
 
@@ -74,7 +74,7 @@ That means:
 
 Tools now make this easy enough for the concept stage. Autodesk's Forma, for example, offers a daylight-potential analysis on façades before any windows are designed. Lake|Flato's team described running daylight simulations from the very start of a middle-school project in New Mexico, testing where to put a skylight in the gym to get useful daylight without glare, rather than checking the design at the end.
 
-{{< img src="massing-comparison.png" alt="Two floor plans of the same office. The deep plan on the left has a dark core; the plan with a central courtyard on the right is evenly lit." caption="Same floor area, two massings. The courtyard version lights the middle of the plan that the deep block leaves dark." brief="Side-by-side pair, 1600×800, on charcoal #51565F: deep rectangular plate vs same area with a courtyard. Real Phoebus light maps on the lux scale (dark brown → amber → warm white), with a small legend from 30 to 5,000 lux. Caption line with date/time/sky." >}}
+{{< img src="massing-comparison.png" alt="Two floor plans at the same scale. Left: a long deep block, bright along its windows but dark brown down the middle. Right: a square of the same area with a central courtyard, lit from both the outside and the courtyard, with no dark core." caption="Same floor area, two massings. The courtyard lights the middle of the plan that the deep block leaves dark. Real Phoebus results · Level 1 · 21 March, 12:00, sunny sky · same scale, north up." >}}
 
 ## What early results can and can't tell you
 
