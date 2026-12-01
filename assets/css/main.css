@@ -264,3 +264,19 @@ h1 em, h2 em, .hero-title em, .cta-title em { font-style: italic; color: var(--g
   .nav a[href*="pricing"] { display: none; }
   .brand-name { font-size: 19px; }
 }
+
+/* Compare slider (sDA / ASE reveal) */
+.compare-stage { position: relative; border-radius: var(--radius-image); overflow: hidden; background: var(--surface-card); border: 1px solid var(--hairline-paper); touch-action: pan-y; }
+.compare-stage .compare-img { width: 100%; height: auto; display: block; border-radius: 0; background: var(--surface-card); }
+.compare-top { position: absolute; inset: 0; clip-path: inset(0 0 0 var(--pos)); }
+.compare-top .compare-img { width: 100%; height: 100%; object-fit: cover; }
+.compare-handle { position: absolute; top: 0; bottom: 0; left: var(--pos); width: 2px; margin-left: -1px; background: var(--surface-charcoal); pointer-events: none; }
+.compare-handle span { position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 44px; height: 44px; border-radius: var(--radius-pill); background: var(--gold); color: var(--button-ink); font: 600 16px/44px var(--font-sans); text-align: center; box-shadow: 0 2px 8px rgba(0,0,0,0.2); }
+.compare-tag { position: absolute; top: 12px; padding: 6px 12px; border-radius: var(--radius-pill); background: var(--surface-charcoal); color: var(--ink-on-dark); font: 600 13px/1.2 var(--font-sans); letter-spacing: 0.04em; pointer-events: none; }
+.compare-tag-left { left: 12px; }
+.compare-tag-right { right: 12px; }
+.compare-range { position: absolute; inset: 0; width: 100%; height: 100%; margin: 0; opacity: 0; cursor: ew-resize; -webkit-appearance: none; appearance: none; }
+.compare-stage:has(.compare-range:focus-visible) { outline: 2px solid var(--gold-on-paper); outline-offset: 3px; }
+.compare-legend { display: block; margin-top: 12px; font: 400 14px/1.6 var(--font-sans); color: var(--ink-body); }
+.compare-legend p { margin: 4px 0; }
+.swatch { display: inline-block; width: 14px; height: 14px; border-radius: 3px; vertical-align: -2px; margin-right: 6px; border: 1px solid var(--hairline-paper); }

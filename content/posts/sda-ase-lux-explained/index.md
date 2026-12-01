@@ -11,8 +11,8 @@ categories: ["Daylight basics"]
 tags: ["sDA", "ASE", "lux", "LEED", "LM-83", "EN 17037", "daylight metrics"]
 keywords: ["sDA ASE explained", "spatial daylight autonomy", "annual sunlight exposure", "what is lux", "sDA 300/50", "ASE 1000 250", "LEED daylight credit"]
 cover: "cover.jpg"
-cover_alt: "A floor plan painted in daylight colours from dark brown to warm white, with a legend from 30 to 5,000 lux."
-cover_caption: "Real Phoebus result · office near Boston · one floor · light levels in lux. [Replace with your real image and caption.]"
+cover_alt: "Floor plan of an office level coloured from dark brown to warm cream. The open areas along the windows are cream, meaning they get 300 lux or more for most of the year; small rooms in the middle are dark brown."
+cover_caption: "Real Phoebus result · office test model · Level 1 · whole year (sDA): the share of working hours each spot gets 300 lux or more from daylight."
 cover_brief: "1600×900. One clean plan-view light map on charcoal #51565F with the full Phoebus lux legend (30, 100, 300, 1,000, 2,500, 5,000+). Walls warm white, windows gold. Caption: building, floor, date, time, sky."
 takeaways:
   - "**Lux** is how much light lands on a surface right now. About 300 lux is comfortable for desk work."
@@ -102,7 +102,7 @@ ASE is calculated with no blinds drawn, because its job is to show where sun wil
 
 The two metrics pull in opposite directions. Big glass walls raise sDA, but they also raise ASE. A design that only chases sDA can end up with a bright floor that people cover with blinds all day, which defeats the point. Reading both together tells you whether you have **useful** daylight or just **a lot of** daylight.
 
-{{< img src="sda-vs-ase.png" alt="Two floor plans side by side. Left: sDA map showing most of the floor green as daylit. Right: ASE map of the same floor showing a band of strong direct sun near the south windows." caption="Same floor, two questions. Left: where is there enough daylight most of the year (sDA)? Right: where does strong sun land too often (ASE)?" brief="Pair of plan maps, 1600×800, charcoal #51565F. Left: sDA pass/fail map (daylit points in gold #E9B35C, not daylit in charcoal deep). Right: ASE map (over-exposed points in warm white #FFF6DE). Same floor. Labels sDA 77.9% and ASE 29.3% in gold #F2C879 only if this is the real Boston run." >}}
+{{< compare left="sda.png" right="ase.png" left_label="sDA" right_label="ASE" left_key="#D4922E=Enough daylight (300 lux for half the year or more);#5B606A=Not enough" right_key="#D4922E=Within the limit;#FFF1CF=Too much direct sun (over 1,000 lux for more than 250 hours)" left_alt="sDA map of Level 1: almost every tile is gold, meaning it gets enough daylight, except a cluster of grey tiles in the small rooms in the middle of the plan." right_alt="ASE map of the same floor: the left half of the plan is pale cream, meaning it gets too much direct sun; the middle and right are gold, within the limit." caption="Drag the slider. Same floor, same tiles, two questions: where is there enough daylight most of the year (sDA), and where does strong sun land too often (ASE)? Real Phoebus result · office test model · Level 1 · 1,101 points on a 0.35 m grid · north is up." >}}
 
 ## Reading a real result
 

@@ -1,0 +1,44 @@
+{{/*
+  Before/after slider. Drag (or use arrow keys) to reveal one map over the other.
+  Usage:
+  {{< compare left="sda.png" right="ase.png" left_label="sDA" right_label="ASE"
+      left_key="#D4922E=Enough daylight;#5B606A=Not enough"
+      right_key="#D4922E=Within the limit;#FFF1CF=Too much direct sun"
+      left_alt="..." right_alt="..." caption="..." >}}
+  Colour keys: colour=label pairs separated by ";".
+  Both images must be the same size and framing. Put them in the post's folder.
+*/}}
+{{- $l := .Page.Resources.GetMatch (.Get "left") -}}
+{{- $r := .Page.Resources.GetMatch (.Get "right") -}}
+{{- if and $l $r -}}
+  {{- $li := $l -}}{{- $ri := $r -}}
+  {{- if in (slice "image/jpeg" "image/png" "image/webp") $l.MediaType.Type -}}
+    {{- if gt $l.Width 1800 }}{{ $li = $l.Resize "1800x webp q90" }}{{ else }}{{ $li = $l.Process "webp q90" }}{{ end -}}
+    {{- if gt $r.Width 1800 }}{{ $ri = $r.Resize "1800x webp q90" }}{{ else }}{{ $ri = $r.Process "webp q90" }}{{ end -}}
+  {{- end }}
+<figure class="fig compare">
+  <div class="compare-stage" style="--pos:50%">
+    <img class="compare-img" src="{{ $li.RelPermalink }}" width="{{ $li.Width }}" height="{{ $li.Height }}" alt="{{ .Get "left_alt" }}" loading="lazy" decoding="async">
+    <div class="compare-top" aria-hidden="false">
+      <img class="compare-img" src="{{ $ri.RelPermalink }}" width="{{ $ri.Width }}" height="{{ $ri.Height }}" alt="{{ .Get "right_alt" }}" loading="lazy" decoding="async">
+    </div>
+    <div class="compare-handle" aria-hidden="true"><span>‹ ›</span></div>
+    <span class="compare-tag compare-tag-left" aria-hidden="true">{{ .Get "left_label" }}</span>
+    <span class="compare-tag compare-tag-right" aria-hidden="true">{{ .Get "right_label" }}</span>
+    <input class="compare-range" type="range" min="0" max="100" value="50" step="1"
+      aria-label="Slide to compare the {{ .Get "left_label" }} map (left) with the {{ .Get "right_label" }} map (right)">
+  </div>
+  {{- $keys := slice (dict "label" (.Get "left_label") "key" (.Get "left_key")) (dict "label" (.Get "right_label") "key" (.Get "right_key")) }}
+  <div class="compare-legend">
+    {{- range $keys }}{{ if .key }}
+    <p><strong>{{ .label }}:</strong>
+      {{- range split .key ";" }}{{ $kv := split . "=" }}{{ if eq (len $kv) 2 }} <span class="swatch" style="background: {{ index $kv 0 | safeCSS }}"></span>{{ index $kv 1 }}&nbsp;&nbsp;{{ end }}{{ end }}
+    </p>
+    {{- end }}{{ end }}
+  </div>
+  {{ with .Get "caption" }}<figcaption>{{ . | markdownify }}</figcaption>{{ end }}
+  <script>(function(s){var f=s.parentNode,st=f.querySelector('.compare-stage'),r=f.querySelector('.compare-range');function u(){st.style.setProperty('--pos',r.value+'%')}r.addEventListener('input',u);u()})(document.currentScript)</script>
+</figure>
+{{- else if hugo.IsServer }}
+<figure class="fig"><div class="ph"><strong>Slider images missing: {{ .Get "left" }} / {{ .Get "right" }}</strong></div></figure>
+{{- end -}}
