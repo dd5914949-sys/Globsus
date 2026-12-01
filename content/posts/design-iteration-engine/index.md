@@ -11,8 +11,8 @@ categories: ["Design workflow"]
 tags: ["design iteration", "design options", "sDA", "parametric design", "early design"]
 keywords: ["daylight design iteration", "design option comparison", "daylight optimization", "design space exploration", "compare design alternatives daylight"]
 cover: "cover.jpg"
-cover_alt: "Four floor plans of the same office side by side, each painted with a warm daylight map. The last plan is brightest and most even."
-cover_caption: "Four options for the same floor, compared on one light scale. [Replace with your real Phoebus results.]"
+cover_alt: "Four floor plans of the same long office block side by side, each coloured by daylight. Taller windows, a shallower plan and wider windows are bright across most of the floor; the version with light shelves is darker in the middle."
+cover_caption: "Real Phoebus results · one 20 × 60 m floor, four versions with one change each · Level 1 · 21 March, 12:00, sunny sky · same scale, north up."
 cover_brief: "1600×900. Four plan-view light maps of ONE floor in a 2×2 or 1×4 row: baseline, deeper reveals, lower sill, light shelf. Same lux scale for all, on charcoal #51565F. Small label under each (A, B, C, D) and its sDA in gold #F2C879."
 takeaways:
   - "Checking one design tells you if it passes. Comparing several tells you **what to change**."
@@ -67,7 +67,7 @@ Start with **4 to 8 options**, not 400. Change one thing per option at first:
 | B | Window head raised 300 mm | Light reaches deeper when it enters higher |
 | C | Floor plate 2 m shallower | Less floor sits far from the glass |
 | D | Exterior light shelf added | Shades the desks near the window, bounces light inward |
-| E | Lighter ceiling finish | Interior surfaces carry light further than people expect |
+| E | Windows 30% wider, same spacing | More glass, but also more sun and heat to manage |
 
 Changing one thing at a time is slower than changing everything at once, but you learn which move does the work. Once you know the two or three moves that matter, combine them.
 
@@ -75,13 +75,15 @@ Changing one thing at a time is slower than changing everything at once, but you
 
 Run every option with the **same sky, the same date and time, the same sensor grid and the same materials** except the thing you changed. Then put the results side by side on one colour scale. If option C uses a different scale from option A, your eye will lie to you.
 
-{{< img src="options-table.png" alt="A table of five design options with their daylight score, sun-exposure score and a small light map for each." caption="One row per option, one colour scale, two numbers. This is the page a design review actually needs." brief="Results table, 1600×1000. Five rows (A–E). Columns: thumbnail light map (same lux scale), sDA %, ASE %, one-line note. Highlight the best row with a gold-tint band. Paper #FFFFFF card, hairline #E4DDD0 rules, Inter text. Use your real run numbers only." >}}
+{{< img src="options-table.png" alt="Four result cards side by side, one per design option, each with a light map and three figures. Wider windows score best with over 99% of the floor at 300 lux or more and a median of 609 lux; taller windows 97% and 570 lux; the shallower plan 96% and 516 lux; light shelves 82% and 437 lux." caption="Our own test: one floor of a 20 × 60 m block, four versions, each changing one thing. Figures are estimated from the map colours at a single moment (21 March, 12:00, sunny sky), not year-round scores." >}}
+
+**What the test showed.** Wider windows and taller windows lifted almost the whole floor above 300 lux. The shallower plan did nearly as well with no extra glass at all. The light shelves did worst: at noon the sun is too high to strike the east and west façades, so the shelves had no direct sunlight to bounce inward, yet they still shaded part of the glass. They might do better on a south façade, or with a glare check, which this single-moment test does not measure. And the extra glass in the winning option brings more sun and heat to manage, a trade-off that only a year-round run shows. That is exactly why you compare rather than assume.
 
 ### 4. Keep a record and go round again
 
 Write down each option, its numbers and the decision you made. One line each is enough. Six months later, when someone asks why the sills are at 900 mm, you have the answer, and the next project starts from what you learned.
 
-Then go round the loop again with a narrower question: *we know a light shelf helps; how deep should it be?*
+Then go round the loop again with a narrower question: *taller and wider windows both help; which costs less glass and less glare for the same daylight?*
 
 ## How far can you take it?
 
