@@ -9,8 +9,11 @@
 {{- if or .Draft (eq hugo.Environment "development") }}
 <meta name="robots" content="noindex">
 {{- end }}
-<meta name="theme-color" content="#656970">
+<meta name="theme-color" content="#1b2636">
+<link rel="icon" href="{{ "favicon.ico" | relURL }}" sizes="32x32">
 <link rel="icon" href="{{ "favicon.svg" | relURL }}" type="image/svg+xml">
+<link rel="apple-touch-icon" href="{{ "apple-touch-icon.png" | relURL }}">
+<link rel="manifest" href="{{ "site.webmanifest" | relURL }}">
 <link rel="alternate" type="application/rss+xml" title="{{ site.Title }}" href="{{ "index.xml" | absURL }}">
 
 {{/* Fonts: Fraunces for headings, Inter for text (design system) */}}
@@ -65,7 +68,7 @@
   "mainEntityOfPage" .Permalink
   "keywords" (delimit (.Params.keywords | default (slice)) ", ")
   "author" (dict "@type" "Organization" "name" "Phoebus Daylight" "url" site.Params.mainSite)
-  "publisher" (dict "@type" "Organization" "name" "Phoebus Daylight" "url" site.Params.mainSite "logo" (dict "@type" "ImageObject" "url" ("favicon.svg" | absURL)))
+  "publisher" (dict "@type" "Organization" "name" "Phoebus Daylight" "url" site.Params.mainSite "logo" (dict "@type" "ImageObject" "url" ("icon-512.png" | absURL) "width" 512 "height" 512))
 -}}
 <script type="application/ld+json">{{ $ld | jsonify | safeJS }}</script>
 {{- else if .IsHome }}

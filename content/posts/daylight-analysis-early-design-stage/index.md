@@ -13,7 +13,7 @@ keywords: ["daylight analysis early design stage", "early stage daylight modelin
 cover: "cover.jpg"
 cover_alt: "Three floor plans of the same size side by side, coloured by daylight: a long deep block with a dark middle, a square with a central courtyard that is bright all round, and an L-shape with a dark inner corner."
 cover_caption: "Real Phoebus results · three massing options of about the same floor area (1,150–1,200 m²) · Level 1 · 21 March, 12:00, sunny sky · same scale, north up."
-cover_brief: "1600×900. Three massing studies (e.g. deep block, courtyard, L-shape) as plan-view light maps of the same floor area, same lux scale, on charcoal #51565F. Labels in Inter, key sDA or average lux under each in gold #F2C879."
+cover_brief: "1600×900. Three massing studies (e.g. deep block, courtyard, L-shape) as plan-view light maps of the same floor area, same lux scale, on navy #223042. Labels in Inter, key sDA or average lux under each in pale gold #FCE7BE."
 takeaways:
   - "Orientation, plan depth, floor-to-ceiling height and window area decide most of a building's daylight, and they are fixed early."
   - "Analysis done at the end can only confirm or patch. Analysis done early can **shape** the design."

@@ -13,7 +13,7 @@ keywords: ["daylight design iteration", "design option comparison", "daylight op
 cover: "cover.jpg"
 cover_alt: "Four floor plans of the same long office block side by side, each coloured by daylight. Taller windows, a shallower plan and wider windows are bright across most of the floor; the version with light shelves is darker in the middle."
 cover_caption: "Real Phoebus results · one 20 × 60 m floor, four versions with one change each · Level 1 · 21 March, 12:00, sunny sky · same scale, north up."
-cover_brief: "1600×900. Four plan-view light maps of ONE floor in a 2×2 or 1×4 row: baseline, deeper reveals, lower sill, light shelf. Same lux scale for all, on charcoal #51565F. Small label under each (A, B, C, D) and its sDA in gold #F2C879."
+cover_brief: "1600×900. Four plan-view light maps of ONE floor in a 2×2 or 1×4 row: baseline, deeper reveals, lower sill, light shelf. Same lux scale for all, on navy #223042. Small label under each (A, B, C, D) and its sDA in pale gold #FCE7BE."
 takeaways:
   - "Checking one design tells you if it passes. Comparing several tells you **what to change**."
   - "Start with 4 to 8 options and one clear goal, not thousands of runs."
@@ -44,7 +44,7 @@ Researchers have been pointing this out for years. A thesis from Politecnico di 
 
 That last step is the whole idea. **The best design was not one of the options you started with.** It came from seeing them side by side.
 
-{{< img src="loop-diagram.png" alt="A circular diagram with four steps: set a goal, make options, run and compare, keep the winner and refine." caption="The iteration loop: goal, options, compare, refine. Then go round again with a narrower question." brief="Simple loop diagram, 1600×900, paper background #F6F2EA. Four steps on a circle joined by gold #8C5A14 arrows: 1 Set one goal, 2 Make 4–8 options, 3 Run and compare on one scale, 4 Keep the best, refine. Fraunces labels, no icons or stock art." >}}
+{{< img src="loop-diagram.png" alt="A circular diagram with four steps: set a goal, make options, run and compare, keep the winner and refine." caption="The iteration loop: goal, options, compare, refine. Then go round again with a narrower question." brief="Simple loop diagram, 1600×900, paper background #F6F2EA. Four steps on a circle joined by blue #2F6688 arrows: 1 Set one goal, 2 Make 4–8 options, 3 Run and compare on one scale, 4 Keep the best, refine. Fraunces labels, no icons or stock art." >}}
 
 ## The four parts of an iteration engine
 

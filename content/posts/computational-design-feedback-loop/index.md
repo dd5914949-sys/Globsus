@@ -46,7 +46,7 @@ Any daylight feedback loop, whatever the software, has the same five parts:
 4. **Return:** bringing results back as numbers and colours you can see on the model.
 5. **Decide:** you look, change something, and go round again.
 
-{{< img src="five-links.png" alt="A loop diagram with five labelled steps: model, translate, simulate, return, decide." caption="The feedback loop. The slowest link sets the pace of the whole thing." brief="Loop diagram, 1600×800, paper #F6F2EA. Five steps around a circle with gold-on-paper #8C5A14 arrows: Model → Translate → Simulate → Return → Decide. Under each, one short line (e.g. 'Rhino / BIM', 'surfaces, glass, grid, north', 'sky + sun', 'colours on the model', 'change one thing'). Fraunces headings, Inter text." >}}
+{{< img src="five-links.png" alt="A loop diagram with five labelled steps: model, translate, simulate, return, decide." caption="The feedback loop. The slowest link sets the pace of the whole thing." brief="Loop diagram, 1600×800, paper #F6F2EA. Five steps around a circle with blue #2F6688 arrows: Model → Translate → Simulate → Return → Decide. Under each, one short line (e.g. 'Rhino / BIM', 'surfaces, glass, grid, north', 'sky + sun', 'colours on the model', 'change one thing'). Fraunces headings, Inter text." >}}
 
 The pace of the loop is set by its slowest link. If translation means a day of cleaning up a model by hand, fast simulation doesn't help. If simulation takes overnight, a slick interface doesn't help either.
 

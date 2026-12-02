@@ -13,7 +13,7 @@ keywords: ["daylight analysis case study", "daylight simulation case study", "da
 cover: "cover.jpg"
 cover_alt: "A before-and-after pair of classroom floor plans with daylight maps. After adding a light shelf, light is more even across the room."
 cover_caption: "Before and after: the kind of change these case studies describe. [Illustrative. Replace with your own Phoebus result.]"
-cover_brief: "1600×900. Generic before/after pair on charcoal #51565F: the same classroom plan, 'As designed' vs 'After change' (e.g. light shelf + shade). Your own Phoebus light maps only; do NOT reproduce images from the cited projects. Label clearly as illustrative."
+cover_brief: "1600×900. Generic before/after pair on navy #223042: the same classroom plan, 'As designed' vs 'After change' (e.g. light shelf + shade). Your own Phoebus light maps only; do NOT reproduce images from the cited projects. Label clearly as illustrative."
 takeaways:
   - "In every case, the useful output was a **comparison** between options, not a single score."
   - "The winning change was often modest: a shade at the right height, a screen of the right openness, a lighter surface."

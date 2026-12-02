@@ -6,7 +6,7 @@ Put each image in the post's own folder (`content/posts/<folder>/`) with exactly
 
 - **Real light maps are the brand's photography.** Plan views with walls in warm white, windows in gold, light painted on the lux scale (30 lux dark brown → 5,000+ warm white). Never stock photos of buildings, people or suns.
 - **Every light map gets a caption**: building, floor, date, time and sky. Example: *Real Phoebus result · office near Boston · ground floor · 21 March, 12:00, sunny day*.
-- **Diagrams** use only the brand colours: charcoal `#656970` / `#51565F`, paper `#F6F2EA`, gold `#E9B35C` (on charcoal) or `#8C5A14` (on paper), Fraunces for titles, Inter for labels.
+- **Diagrams** use only the brand colours: navy `#1B2636` / `#223042`, paper `#F6F2EA`, pale gold `#FCE7BE` (on navy) or blue `#2F6688` (on paper), Fraunces for titles, Inter for labels.
 - **Don't copy images from the cited case studies** (NYT, Shimizu, Lake|Flato, etc.). Draw your own diagrams or use your own Phoebus runs.
 - **Numbers in images must be real.** If you don't have the real figure, leave the number off.
 - **No AI-generated 'photos' of real buildings or people.** AI tools are fine for abstract backgrounds or to help lay out diagrams; light maps should come from real runs.
@@ -33,8 +33,8 @@ Folder: `content/posts/design-iteration-engine/`
 
 | File | What to make | Alt text (already in the post) |
 |---|---|---|
-| `cover.jpg` | 1600×900. Four plan-view light maps of ONE floor in a 2×2 or 1×4 row: baseline, deeper reveals, lower sill, light shelf. Same lux scale for all, on charcoal #51565F. Small label under each (A, B, C, D) and its sDA in gold #F2C879. | Four floor plans of the same office side by side, each painted with a warm daylight map. The last plan is brightest and most even. |
-| `loop-diagram.png` | Simple loop diagram, 1600×900, paper background #F6F2EA. Four steps on a circle joined by gold #8C5A14 arrows: 1 Set one goal, 2 Make 4–8 options, 3 Run and compare on one scale, 4 Keep the best, refine. Fraunces labels, no icons or stock art. | A circular diagram with four steps: set a goal, make options, run and compare, keep the winner and refine. |
+| `cover.jpg` | 1600×900. Four plan-view light maps of ONE floor in a 2×2 or 1×4 row: baseline, deeper reveals, lower sill, light shelf. Same lux scale for all, on navy #223042. Small label under each (A, B, C, D) and its sDA in pale gold #FCE7BE. | Four floor plans of the same office side by side, each painted with a warm daylight map. The last plan is brightest and most even. |
+| `loop-diagram.png` | Simple loop diagram, 1600×900, paper background #F6F2EA. Four steps on a circle joined by blue #2F6688 arrows: 1 Set one goal, 2 Make 4–8 options, 3 Run and compare on one scale, 4 Keep the best, refine. Fraunces labels, no icons or stock art. | A circular diagram with four steps: set a goal, make options, run and compare, keep the winner and refine. |
 | `options-table.png` | Results table, 1600×1000. Five rows (A–E). Columns: thumbnail light map (same lux scale), sDA %, ASE %, one-line note. Highlight the best row with a gold-tint band. Paper #FFFFFF card, hairline #E4DDD0 rules, Inter text. Use your real run numbers only. | A table of five design options with their daylight score, sun-exposure score and a small light map for each. |
 
 ## 2. Why daylight analysis belongs at the start of design, not the end
@@ -42,18 +42,18 @@ Folder: `content/posts/daylight-analysis-early-design-stage/`
 
 | File | What to make | Alt text (already in the post) |
 |---|---|---|
-| `cover.jpg` | 1600×900. Three massing studies (e.g. deep block, courtyard, L-shape) as plan-view light maps of the same floor area, same lux scale, on charcoal #51565F. Labels in Inter, key sDA or average lux under each in gold #F2C879. | Three simple building massing models seen from above, each with a daylight map on its floor plates. |
-| `decision-timeline.png` | Horizontal timeline graphic, 1600×700, paper #F6F2EA. Stages: Concept, Schematic, Design development, Construction docs, Construction. Above each, the daylight decisions still open (big gold-on-paper #8C5A14 words early, small grey words late). No stock icons. | A timeline from concept to construction. Early stages are labelled with the daylight decisions made there: orientation, depth, height, glazing. Late stages show only small fixes: blinds, finishes. |
-| `massing-comparison.png` | Side-by-side pair, 1600×800, on charcoal #51565F: deep rectangular plate vs same area with a courtyard. Real Phoebus light maps on the lux scale (dark brown → amber → warm white), with a small legend from 30 to 5,000 lux. Caption line with date/time/sky. | Two floor plans of the same office. The deep plan on the left has a dark core; the plan with a central courtyard on the right is evenly lit. |
+| `cover.jpg` | 1600×900. Three massing studies (e.g. deep block, courtyard, L-shape) as plan-view light maps of the same floor area, same lux scale, on navy #223042. Labels in Inter, key sDA or average lux under each in pale gold #FCE7BE. | Three simple building massing models seen from above, each with a daylight map on its floor plates. |
+| `decision-timeline.png` | Horizontal timeline graphic, 1600×700, paper #F6F2EA. Stages: Concept, Schematic, Design development, Construction docs, Construction. Above each, the daylight decisions still open (big blue #2F6688 words early, small grey words late). No stock icons. | A timeline from concept to construction. Early stages are labelled with the daylight decisions made there: orientation, depth, height, glazing. Late stages show only small fixes: blinds, finishes. |
+| `massing-comparison.png` | Side-by-side pair, 1600×800, on navy #223042: deep rectangular plate vs same area with a courtyard. Real Phoebus light maps on the lux scale (dark brown → amber → warm white), with a small legend from 30 to 5,000 lux. Caption line with date/time/sky. | Two floor plans of the same office. The deep plan on the left has a dark core; the plan with a central courtyard on the right is evenly lit. |
 
 ## 3. sDA, ASE and lux explained without the jargon
 Folder: `content/posts/sda-ase-lux-explained/`
 
 | File | What to make | Alt text (already in the post) |
 |---|---|---|
-| `cover.jpg` | 1600×900. One clean plan-view light map on charcoal #51565F with the full Phoebus lux legend (30, 100, 300, 1,000, 2,500, 5,000+). Walls warm white, windows gold. Caption: building, floor, date, time, sky. | A floor plan painted in daylight colours from dark brown to warm white, with a legend from 30 to 5,000 lux. |
+| `cover.jpg` | 1600×900. One clean plan-view light map on navy #223042 with the full Phoebus lux legend (30, 100, 300, 1,000, 2,500, 5,000+). Walls warm white, windows gold. Caption: building, floor, date, time, sky. | A floor plan painted in daylight colours from dark brown to warm white, with a legend from 30 to 5,000 lux. |
 | `lux-scale.png` | Horizontal legend graphic, 1600×500, paper #F6F2EA. Six colour steps using the brand lux tokens: 30 #16120E, 100 #3A2212, 300 #844614, 1,000 #D4822A, 2,500 #F3C66B, 5,000+ #FFF6DE. Under each, an everyday example (corridor, desk work, bright office, near a window, sun patch). Log spacing. | A colour scale running from dark brown at 30 lux through amber at 300 and 1,000 lux to warm white at 5,000 lux and above, with everyday examples under each step. |
-| `sda-vs-ase.png` | Pair of plan maps, 1600×800, charcoal #51565F. Left: sDA pass/fail map (daylit points in gold #E9B35C, not daylit in charcoal deep). Right: ASE map (over-exposed points in warm white #FFF6DE). Same floor. Labels sDA 77.9% and ASE 29.3% in gold #F2C879 only if this is the real Boston run. | Two floor plans side by side. Left: sDA map showing most of the floor green as daylit. Right: ASE map of the same floor showing a band of strong direct sun near the south windows. |
+| `sda-vs-ase.png` | Pair of plan maps, 1600×800, navy #223042. Left: sDA pass/fail map (daylit points in gold #E9B35C, not daylit in charcoal deep). Right: ASE map (over-exposed points in warm white #FFF6DE). Same floor. Labels sDA 77.9% and ASE 29.3% in pale gold #FCE7BE only if this is the real Boston run. | Two floor plans side by side. Left: sDA map showing most of the floor green as daylit. Right: ASE map of the same floor showing a band of strong direct sun near the south windows. |
 
 ## 4. The computational feedback loop: connecting daylight analysis to Rhino, Grasshopper and APIs
 Folder: `content/posts/computational-design-feedback-loop/`
@@ -61,7 +61,7 @@ Folder: `content/posts/computational-design-feedback-loop/`
 | File | What to make | Alt text (already in the post) |
 |---|---|---|
 | `cover.jpg` | 1600×900. Screenshot-style composite: Rhino viewport (dark UI) with a floor coloured on the Phoebus lux scale, and beside it a small panel of 2–3 sliders (window head height, plan depth, shade depth). Use your own screenshot; crop out unrelated UI. No third-party logos. | A Rhino viewport showing a building model whose floor plates are coloured with a daylight map, next to a simple parametric slider panel. |
-| `five-links.png` | Loop diagram, 1600×800, paper #F6F2EA. Five steps around a circle with gold-on-paper #8C5A14 arrows: Model → Translate → Simulate → Return → Decide. Under each, one short line (e.g. 'Rhino / BIM', 'surfaces, glass, grid, north', 'sky + sun', 'colours on the model', 'change one thing'). Fraunces headings, Inter text. | A loop diagram with five labelled steps: model, translate, simulate, return, decide. |
+| `five-links.png` | Loop diagram, 1600×800, paper #F6F2EA. Five steps around a circle with blue #2F6688 arrows: Model → Translate → Simulate → Return → Decide. Under each, one short line (e.g. 'Rhino / BIM', 'surfaces, glass, grid, north', 'sky + sun', 'colours on the model', 'change one thing'). Fraunces headings, Inter text. | A loop diagram with five labelled steps: model, translate, simulate, return, decide. |
 | `api-diagram.png` | Simple diagram, 1600×700, paper #F6F2EA: left a laptop with a building outline, arrow 'model (IFC / .3dm)' to a rounded box 'remote simulation', arrow back 'light map + scores'. Brand charcoal and gold only, no cloud clip-art or vendor logos. | A diagram showing a laptop with Rhino sending a model to a cloud service and receiving a coloured daylight map back. |
 
 ## 5. From simulation to design decision: five published cases where daylight analysis changed the building
@@ -69,7 +69,7 @@ Folder: `content/posts/simulation-to-design-decision/`
 
 | File | What to make | Alt text (already in the post) |
 |---|---|---|
-| `cover.jpg` | 1600×900. Generic before/after pair on charcoal #51565F: the same classroom plan, 'As designed' vs 'After change' (e.g. light shelf + shade). Your own Phoebus light maps only; do NOT reproduce images from the cited projects. Label clearly as illustrative. | A before-and-after pair of classroom floor plans with daylight maps. After adding a light shelf, light is more even across the room. |
+| `cover.jpg` | 1600×900. Generic before/after pair on navy #223042: the same classroom plan, 'As designed' vs 'After change' (e.g. light shelf + shade). Your own Phoebus light maps only; do NOT reproduce images from the cited projects. Label clearly as illustrative. | A before-and-after pair of classroom floor plans with daylight maps. After adding a light shelf, light is more even across the room. |
 | `case-nyt-diagram.png` | Our own simple section diagram, 1600×700, paper #F6F2EA: façade with roller shade, ceiling lights, an arrow showing a ~7 m 'daylight dimming zone', a photosensor icon. Brand colours only. Do not use photos of the Times building. | A section diagram of an office floor showing a window, an automated shade, and a 7-metre daylight zone where electric lights dim. |
 
 ## 6. Daylight vs. glare: why more light isn't always better  *(outline: images later)*

@@ -13,7 +13,7 @@ keywords: ["sDA ASE explained", "spatial daylight autonomy", "annual sunlight ex
 cover: "cover.png"
 cover_alt: "Floor plan of an office level coloured from dark brown to warm cream. The open areas along the windows are cream, meaning they get 300 lux or more for most of the year; small rooms in the middle are dark brown."
 cover_caption: "Real Phoebus result · office test model · Level 1 · whole year (sDA): the share of working hours each spot gets 300 lux or more from daylight."
-cover_brief: "1600×900. One clean plan-view light map on charcoal #51565F with the full Phoebus lux legend (30, 100, 300, 1,000, 2,500, 5,000+). Walls warm white, windows gold. Caption: building, floor, date, time, sky."
+cover_brief: "1600×900. One clean plan-view light map on navy #223042 with the full Phoebus lux legend (30, 100, 300, 1,000, 2,500, 5,000+). Walls warm white, windows gold. Caption: building, floor, date, time, sky."
 takeaways:
   - "**Lux** is how much light lands on a surface right now. About 300 lux is comfortable for desk work."
   - "**sDA** is the share of the floor that gets at least 300 lux for at least half the working hours of the year."
